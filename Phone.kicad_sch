@@ -1,0 +1,224 @@
+(kicad_sch
+	(version 20250114)
+	(generator "eeschema")
+	(generator_version "9.0")
+	(uuid "cd6e62b4-018f-4edc-99c8-2032e7727215")
+	(paper "A4")
+	(lib_symbols)
+	(sheet
+		(at 152.4 83.82)
+		(size 15.24 17.78)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "29c0ade1-6273-4281-935d-2f083e152fca")
+		(property "Sheetname" "AUDIO"
+			(at 152.4 83.1084 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "AUDIO.kicad_sch"
+			(at 152.4 102.1846 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "Phone"
+				(path "/cd6e62b4-018f-4edc-99c8-2032e7727215"
+					(page "5")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 175.26 83.82)
+		(size 12.7 17.78)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "2c4ffcc7-1c38-4456-87be-de3cafe267d5")
+		(property "Sheetname" "USB-OTG"
+			(at 175.26 83.1084 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "USB-OTG.kicad_sch"
+			(at 175.26 102.1846 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "Phone"
+				(path "/cd6e62b4-018f-4edc-99c8-2032e7727215"
+					(page "6")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 129.54 83.82)
+		(size 15.24 17.78)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "2ce30117-73c5-44ee-b66f-55c42fa747a7")
+		(property "Sheetname" "MODEM"
+			(at 129.54 83.1084 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "MODEM.kicad_sch"
+			(at 129.54 102.1846 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "Phone"
+				(path "/cd6e62b4-018f-4edc-99c8-2032e7727215"
+					(page "4")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 106.68 83.82)
+		(size 16.51 17.78)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "354428af-6d6f-4fdb-ae69-70e4ce2baf98")
+		(property "Sheetname" "DISPLAY"
+			(at 106.68 83.1084 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "DISPLAY.kicad_sch"
+			(at 106.68 102.1846 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "Phone"
+				(path "/cd6e62b4-018f-4edc-99c8-2032e7727215"
+					(page "3")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 74.93 83.82)
+		(size 24.13 17.78)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "8f721df7-5945-4018-b227-a7b61325c89a")
+		(property "Sheetname" "CORE"
+			(at 74.93 83.1084 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "CORE.kicad_sch"
+			(at 74.93 102.1846 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "Phone"
+				(path "/cd6e62b4-018f-4edc-99c8-2032e7727215"
+					(page "2")
+				)
+			)
+		)
+	)
+	(sheet_instances
+		(path "/"
+			(page "#")
+		)
+	)
+	(embedded_fonts no)
+)

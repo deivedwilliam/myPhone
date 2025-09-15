@@ -1,0 +1,6 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "Phone-altium-import")(type "KiCad")(uri "${KIPRJMOD}/Phone-altium-import.kicad_sym")(options "")(descr ""))
+  (lib (name "ComponentsLibrary")(type "KiCad")(uri "${KIPRJMOD}/ComponentsLibrary.kicad_sym")(options "")(descr ""))
+  (lib (name "SL2_1S")(type "KiCad")(uri "C:/Users/Lorrane Azevedo/Documents/kicadlibs/ul_SL2-1S/SL2_1S.kicad_sym")(options "")(descr ""))
+)
